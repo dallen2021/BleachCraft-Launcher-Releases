@@ -5,7 +5,7 @@ Electron auto-update metadata.
 
 Use the website for normal downloads:
 
-- [BleachCraft download page](https://bleachcraft-wiki.vercel.app/download)
+- [BleachCraft download page](https://bleachcraft.net/download)
 
 The launcher source code lives in a separate private repository. Published
 releases here should include:
