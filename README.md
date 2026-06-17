@@ -13,9 +13,9 @@ releases here should include:
 - `BleachCraft-Windows-Setup.exe`
 - `BleachCraft-Windows-Setup.exe.blockmap`
 - `latest.yml`
-- `BleachCraft-macOS.dmg`
-- `BleachCraft-macOS.zip`
-- `latest-mac.yml`
+
+macOS releases are intentionally paused until the Mac runtime path is ready for
+public players.
 
 Draft releases are for inspection. Only published releases are visible to
 players and Electron auto-update clients.
